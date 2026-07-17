@@ -2,7 +2,7 @@
 
 **Software Tester & CS Student @ FH Campus Wien**
 
-I'm a Master's student in Technical Management passionate about software quality, mobile development, and building reliable systems.
+I'm a Master's student in Technical Management passionate about software quality, project coordination, and building reliable systems.
 
 ---
 
