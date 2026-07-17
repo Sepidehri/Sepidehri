@@ -20,7 +20,7 @@ I'm a Master's student in Technical Management passionate about software quality
 
 | Project | Description | Tech |
 |---|---|---|
-| [FHChatroom](https://github.com/Sepidehri/llghjfdghjkl-) | Real-time chat app built for my thesis | Kotlin · Firebase |
+| [FHChatroom](https://github.com/BaharRaf/FhChatRoom) | Real-time chat app built for my thesis | Kotlin · Firebase |
 | [Augmentedreality](https://github.com/Sepidehri/Augmentedreality) | AR application project | C# |
 | [task-terminator](https://github.com/Sepidehri/task-terminator) | Task management web app | JavaScript |
 | [StarPath](https://github.com/Sepidehri/StarPath) | Web project with HTML/CSS | HTML |
