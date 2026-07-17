@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sepideh Riahi 👋
 
-<!--
-**Sepidehri/Sepidehri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Tester & CS Student @ FH Campus Wien**
 
-Here are some ideas to get you started:
+I'm a Master's student in Technical Management passionate about software quality, mobile development, and building reliable systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** Java · Kotlin · Python · JavaScript · HTML/CSS  
+**Mobile:** Android Studio · Firebase  
+**Testing:** JUnit · Exploratory Testing · Test Case Design  
+**Tools:** Git · Docker · IntelliJ IDEA · WildFly  
+**Concepts:** Agile/Scrum · REST APIs · Database Design · UI/UX
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [FHChatroom](https://github.com/Sepidehri/llghjfdghjkl-) | Real-time chat app built for my thesis | Kotlin · Firebase |
+| [Augmentedreality](https://github.com/Sepidehri/Augmentedreality) | AR application project | C# |
+| [task-terminator](https://github.com/Sepidehri/task-terminator) | Task management web app | JavaScript |
+| [StarPath](https://github.com/Sepidehri/StarPath) | Web project with HTML/CSS | HTML |
+| [yolo5](https://github.com/Sepidehri/yolo5) | Computer vision / ML project | Python |
+
+---
+
+## 📍 Vienna, Austria  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/sepideh-riahi)
