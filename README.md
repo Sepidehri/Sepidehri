@@ -1,32 +1,22 @@
-# Hi, I'm Sepideh Riahi 👋
+# Sepideh Riahi
 
-**Software Tester & CS Student @ FH Campus Wien**
+**Software Tester · Junior Developer · Vienna, Austria**
 
-I'm a Master's student in Technical Management passionate about software quality, project coordination, and building reliable systems.
+BSc Computer Science and Digital Communication at FH Campus Wien (completing 2026), starting a Master's in Technical Management in September.
 
----
+I work where software testing and development meet. My bachelor thesis covers Exploratory Testing and Session-Based Test Management — I developed the Android app I evaluated the method on. Before computer science I studied Genetics and English, and taught adult language courses for seven years.
 
-## 🛠️ Tech Stack
+## Tech
 
-**Languages:** Java · Kotlin · Python · JavaScript · HTML/CSS  
-**Mobile:** Android Studio · Firebase  
-**Testing:** JUnit · Exploratory Testing · Test Case Design  
-**Tools:** Git · Docker · IntelliJ IDEA · WildFly  
-**Concepts:** Agile/Scrum · REST APIs · Database Design · UI/UX
+**Languages:** Java · Kotlin · Python · JavaScript · SQL · HTML/CSS
+**Testing:** Manual, functional & regression testing · Exploratory Testing · SBTM · Apache JMeter · Postman · test documentation
+**AI & Data:** Deep learning · computer vision · TensorFlow · PyTorch
+**Tools:** Git · Firebase · MySQL · Android Studio · Unity · Agile/Scrum
 
----
+## Languages
 
-## 🚀 Featured Projects
+Persian (native) · German (fluent) · English (fluent)
 
-| Project | Description | Tech |
-|---|---|---|
-| [FHChatroom](https://github.com/BaharRaf/FhChatRoom) | Real-time chat app built for my thesis | Kotlin · Firebase |
-| [Augmentedreality](https://github.com/Sepidehri/Augmentedreality) | AR application project | C# |
-| [task-terminator](https://github.com/Sepidehri/task-terminator) | Task management web app | JavaScript |
-| [StarPath](https://github.com/Sepidehri/StarPath) | Web project with HTML/CSS | HTML |
-| [yolo5](https://github.com/Sepidehri/yolo5) | Computer vision / ML project | Python |
+## Contact
 
----
-
-## 📍 Vienna, Austria  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/sepideh-riahi)
+sepidriahi@gmail.com · [LinkedIn](https://linkedin.com/in/sepideh-riahi)
