@@ -2,7 +2,7 @@
 
 **Software Tester · Junior Developer · Vienna, Austria**
 
-BSc Computer Science and Digital Communication at FH Campus Wien (completing 2026), starting a Master's in Technical Management in September.
+BSc Computer Science and Digital Communication at FH Campus Wien (completed 09/2026), Master's in Technical Management in progress.
 
 I work where software testing and development meet. My bachelor thesis covers Exploratory Testing and Session-Based Test Management — I developed the Android app I evaluated the method on. Before computer science I studied Genetics and English, and taught adult language courses for seven years.
 
