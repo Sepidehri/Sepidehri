@@ -1,10 +1,10 @@
 # Sepideh Riahi
 
-**Software Tester · Junior Developer · Vienna, Austria**
+Software tester with about four years of hands-on experience testing travel booking platforms and accounting software — from manual functional and regression testing to API testing with Postman and performance testing with Apache JMeter.
 
-BSc Computer Science and Digital Communication at FH Campus Wien (completed 09/2026), Master's in Technical Management in progress.
+My bachelor's thesis focused on exploratory testing and Session-Based Test Management: I built an Android chat application from scratch and used it as the test object to apply the method in practice.
 
-I work where software testing and development meet. My bachelor thesis covers Exploratory Testing and Session-Based Test Management — I developed the Android app I evaluated the method on. Before computer science I studied Genetics and English, and taught adult language courses for seven years.
+I am now studying for an MSc in Technical Management at Hochschule Campus Wien, with a strong interest in project management and coordination as well as AI integration and AI-supported development.
 
 ## Tech
 
